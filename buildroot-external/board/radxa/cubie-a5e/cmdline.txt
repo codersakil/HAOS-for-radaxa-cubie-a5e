@@ -1,0 +1,1 @@
+zram.enabled=1 zram.num_devices=3 systemd.condition-first-boot=true

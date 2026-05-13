@@ -1,0 +1,5 @@
+config BR2_PACKAGE_AIC8800
+	tristate "AIC AIC8800 WiFi 6 driver"
+	depends on BR2_LINUX_KERNEL
+	---help---
+	  Driver for AIC Semiconductor AIC8800 WiFi 6 adapters.

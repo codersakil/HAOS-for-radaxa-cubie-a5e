@@ -1,0 +1,3 @@
+BOARD_NAME="Cubie A5E"
+SYSTEM_NAME="haos"
+MACHINE_ID=""
